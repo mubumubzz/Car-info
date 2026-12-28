@@ -1,0 +1,6 @@
+{
+  "name": "DriveOS",
+  "description": "Tesla-style Android car cockpit dashboard with live moving vehicle visualization, reactive lights/brakes/indicators, GPS speed & odometer, oil change & service history tracker, navigation, and music controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

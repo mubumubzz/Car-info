@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">DriveOS</string>
+    <string name="tab_cockpit">Cockpit</string>
+    <string name="tab_navigation">Nav</string>
+    <string name="tab_music">Music</string>
+    <string name="tab_service">Service</string>
+    <string name="sim_mode_label">SIM</string>
+    <string name="gps_live_label">GPS</string>
+    <string name="gps_searching_label">GPS...</string>
+    <string name="btn_lights">Lights</string>
+    <string name="btn_brake">Brake</string>
+    <string name="btn_hazard">Hazard</string>
+    <string name="btn_left_signal">Left indicator</string>
+    <string name="btn_right_signal">Right indicator</string>
+    <string name="cd_car_visualization">Live vehicle visualization</string>
+    <string name="cd_album_art">Album cover artwork</string>
+    <string name="cd_add_service">Add service record</string>
+    <string name="cd_pick_photo">Select your car photo</string>
+</resources>
